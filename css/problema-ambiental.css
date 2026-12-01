@@ -80,6 +80,7 @@ nav a:hover, nav a.active {
     padding: 25px;
     border-radius: 12px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    text-align: left;
 }
 
 .contenido h2 {
@@ -87,6 +88,7 @@ nav a:hover, nav a.active {
     border-bottom: 2px solid #e8f5e9;
     padding-bottom: 8px;
     margin-top: 0;
+    text-transform: capitalize;
 }
 
 .contenido p {
@@ -179,6 +181,13 @@ ol li {
     font-size: 0.9rem;
 }
 
+.referencias a {
+    color: #2e7d32;
+    font-weight: bold;
+    text-decoration: underline;
+    margin-left: 4px;
+}
+
 footer {
     text-align: center;
     padding: 20px;
@@ -187,3 +196,4 @@ footer {
     background-color: #e8f5e9;
     margin-top: 40px;
 }
+

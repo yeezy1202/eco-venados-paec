@@ -2,6 +2,7 @@ body {
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: #f0f8f0;
+    color: #1f2921;
 }
 
 header {
@@ -14,14 +15,17 @@ header {
 .header-info h1 {
     margin: 0 0 5px 0;
     font-size: 1.8rem;
+    font-weight: bold;
+    text-align: center;
 }
 
 .subtitulo {
     margin: 0 0 15px 0;
     font-size: 0.95rem;
-    opacity: 0.95;
+    font-style: italic;
     font-weight: bold;
     letter-spacing: 0.5px;
+    text-align: center;
 }
 
 nav {
@@ -43,6 +47,7 @@ nav a {
 
 nav a:hover, nav a.active {
     background-color: rgba(255, 255, 255, 0.2);
+    text-decoration: underline;
 }
 
 .imagen-principal {
@@ -63,10 +68,11 @@ nav a:hover, nav a.active {
     bottom: 0;
     left: 0;
     width: 100%;
-    background: rgba(46,125,50,0.85);
+    background: rgba(46, 125, 50, 0.85);
     color: white;
     margin: 0;
     padding: 15px;
+    font-size: 1.35rem;
     text-align: center;
 }
 
@@ -77,6 +83,26 @@ nav a:hover, nav a.active {
     padding: 25px;
     border-radius: 12px;
     text-align: center;
+}
+
+.contenido h3,
+.objetivos h3 {
+    font-size: 1rem;
+    font-weight: bold;
+    font-style: italic;
+    color: #2e7d32;
+    margin: 6px 0 14px 0;
+    text-align: center;
+}
+
+.enlace-3r {
+    color: #2e7d32;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.enlace-3r:hover {
+    text-decoration: underline;
 }
 
 .objetivos {
@@ -92,7 +118,6 @@ nav a:hover, nav a.active {
     text-align: left;
     display: inline-block;
     margin: 0 auto;
-    text-align: center;
 }
 
 .frase {
@@ -104,7 +129,9 @@ nav a:hover, nav a.active {
 
 .frase p {
     margin: 5px 0;
+    font-size: 1rem;
     font-style: italic;
+    text-align: center;
 }
 
 .frase .institución {
@@ -115,8 +142,9 @@ nav a:hover, nav a.active {
     letter-spacing: 0.5px;
     margin-bottom: 10px;
 }
+
 .logo {
-    height: 45px; 
+    height: 45px;
     width: auto;
     border-radius: 6px;
     object-fit: contain;

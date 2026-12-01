@@ -186,7 +186,7 @@
             const msg = inputMensaje.value.trim();
             const asunto = encodeURIComponent('Recomendación Proyecto PAEC - Eco-Venados');
             const cuerpoTexto = (de ? `De: ${de}\n\n` : '') + (msg || 'Hola equipo Eco-Venados, me gustaría compartir la siguiente recomendación:');
-            btnMailto.href = `mailto:dante965789@gmail.com?subject=${asunto}&body=${encodeURIComponent(cuerpoTexto)}`;
+            btnMailto.href = `mailto:alexferrer2011@gmail.com?subject=${asunto}&body=${encodeURIComponent(cuerpoTexto)}`;
         }
 
         inputRemitente.addEventListener('input', actualizarMailto);
